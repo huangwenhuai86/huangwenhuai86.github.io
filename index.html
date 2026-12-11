@@ -1,0 +1,21 @@
+---
+layout: default
+title: 首页
+---
+
+<h1>黄文淮的博客</h1>
+
+<p>记录数字化转型、数据治理、AI 落地与工程实践中的思考。</p>
+
+<h2>文章</h2>
+
+<ul>
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <small>{{ post.date | date: "%Y-%m-%d" }}</small>
+  </li>
+  {% endfor %}
+</ul>
+
+<p><a href="{{ '/about/' | relative_url }}">关于</a></p>
