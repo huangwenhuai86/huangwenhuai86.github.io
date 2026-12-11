@@ -1,3 +1,5 @@
 title: 黄文淮的博客
 description: 写作与沉淀
-theme: jekyll-theme-minima
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
